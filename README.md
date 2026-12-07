@@ -1,6 +1,6 @@
 # jamlab — 把好奇心，折腾成真。
 
-jamlab 首页的首版可交互原型。奶油白的实验室里有机械臂、示波器、探测小车，角落里有一台厚重的未来核心机。包含 LearnEverything、Data Lab 与小小实验室入口、后续项目位置和实验室介绍。
+jamlab 首页的首版可交互原型。奶油白的实验室里有机械臂、示波器、探测小车，角落里有一台厚重的未来核心机。包含 LearnEverything、Data Lab、小小实验室与正在读入口、后续项目位置和实验室介绍。
 
 ## 本地预览
 
@@ -69,3 +69,11 @@ python3 tests/browser_check.py
 目前收录《编码》给孩子（25 章）与“数学为什么长这样”（7 个主题、49 页），分别链接到既有独立站点的目录和第一课。增加专题时，在 `kids/index.html` 的探索区补充真实标题、问题路线、阅读方式与已核验的入口。未来方向与已开放专题分别呈现，不给尚未制作的课程添加可点击入口。
 
 主站通过 `.kids-card` 进入该系列。Pages 工作流同时发布 `kids/` 目录。学习原则与视觉提案见 `docs/designs/kids/proposal.md`；`tests/browser_check.py` 同时检查系列页和主站。
+
+## 正在读
+
+阅读栏目位于 `/reading/`，线上地址 <https://jamlabq.github.io/reading/>。首页导航和 `.reading-card` 均可进入，页面不依赖 JavaScript。
+
+技术与非技术材料直接维护在 `reading/index.html`，每项记录推荐日期、标题、作者/来源、链接、推荐原因、阅读起点与实际状态。初始收录 2026-12-07 的九项推荐，均为“推荐待读”，不代表已经开始阅读。后续推荐在当次交互继续补入；重复材料更新原条目并保留首次推荐日期，进度只按用户反馈修改。更新时同步页首日期，保持稳定锚点与两组分类。
+
+详细维护规则见 [reading/AGENTS.md](reading/AGENTS.md)。Pages 工作流仅复制阅读页的 HTML 与 CSS，不将维护说明发布为站点资源。本次实现和验证范围见 [页面实施说明](docs/superpowers/plans/2026-12-07-reading-page.md)。

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="jamlab 正在读：技术与人文的阅读清单，记录推荐日期、推荐原因与阅读起点。沿着具体问题，读懂机制，也读懂人的处境。">
+  <title>正在读 · jamlab</title>
+  <link rel="canonical" href="https://jamlabq.github.io/reading/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="reading-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <a class="wordmark" href="../" aria-label="jamlab 首页"><img class="brand-logo" src="../assets/jamlab-logo.png" alt="jamlab" width="460" height="460"></a>
+    <nav aria-label="阅读导航">
+      <a href="#technical">技术阅读 <span>01</span></a>
+      <a href="#humanities">非技术阅读 <span>02</span></a>
+    </nav>
+    <a class="reading-back" href="../">回到实验室 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="reading-hero" aria-labelledby="reading-title">
+      <div class="reading-intro">
+        <p class="eyebrow"><span class="status-dot"></span> THE READING DESK / 004</p>
+        <h1 id="reading-title">正在读<span>。</span></h1>
+        <p class="reading-lead">沿着一个问题，<br>读懂机制，也读懂人的处境。</p>
+        <p class="reading-description">把值得读的材料放在一处，记下为什么推荐、从哪里读起。<br>实际阅读进度与感想，慢慢补上。</p>
+        <p class="reading-updated">最近更新 <time datetime="2026-12-07">2026-12-07</time><span>日期按北京时间记录</span></p>
+      </div>
+      <aside class="start-note" aria-labelledby="start-title">
+        <p class="note-label">挑一份，先翻开</p>
+        <h2 id="start-title">从这里开始</h2>
+        <a href="#llama2-matmul"><span class="start-kind">技术</span><span><strong>llama2.c 的一个小函数</strong><small>把矩阵练习接到真实推理代码。</small></span><span class="start-arrow" aria-hidden="true">↗</span></a>
+        <a href="#hu-shih"><span class="start-kind green">人文</span><span><strong>胡适：除了思想之外，什么是我？</strong><small>看材料怎样支持一个历史判断。</small></span><span class="start-arrow" aria-hidden="true">↗</span></a>
+        <p class="note-foot">每次选一份，带着一个具体问题读。</p>
+      </aside>
+    </section>
+
+    <div class="reading-guide"><span class="reading-status">推荐待读</span><p>当前收录的是推荐材料。“推荐待读”表示尚未确认开始阅读，后续按实际反馈更新进度。</p></div>
+
+    <section class="reading-section" id="technical" aria-labelledby="technical-title">
+      <div class="reading-section-heading"><div><p class="eyebrow muted">01 / UNDER THE HOOD</p><h2 id="technical-title">技术阅读</h2></div><p>从一段计算，到系统为什么这样工作。</p></div>
+      <div class="reading-list">
+        <article class="reading-item" id="llama2-matmul">
+          <div class="item-heading"><p class="item-meta"><span>源码 · 英文 / C</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://github.com/karpathy/llama2.c/blob/master/run.c">llama2.c：run.c <span aria-hidden="true">↗</span></a></h3><p class="item-author">Andrej Karpathy · 本次选读 matmul</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把已经接触的矩阵向量乘法与真实推理实现对应起来。行优先存储、权重下标和输出形状，都能在一个小函数里看到具体用途。</p><p class="reading-start"><strong>从哪里读起</strong>搜索 <code>void matmul</code>，先读这一段。对照 <code>w[i * n + j] * x[j]</code>，弄清 <code>n</code>、<code>d</code>、一行权重与一个输出的关系。完整 <code>forward()</code> 留到注意力等概念补上后再读。</p></div>
+        </article>
+        <article class="reading-item" id="linear-regression">
+          <div class="item-heading"><p class="item-meta"><span>教材章节 · 中文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://zh.d2l.ai/chapter_linear-regression/linear-regression.html">动手学深度学习：线性回归 <span aria-hidden="true">↗</span></a></h3><p class="item-author">Dive into Deep Learning</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>从面积、房龄预测房价的具体例子出发，把输入、权重、预测、损失和参数更新连起来。适合继续追问：系数怎样得到，为什么选择这种计算。</p><p class="reading-start"><strong>从哪里读起</strong>先读特征与标签、线性模型、损失函数，再看参数更新的用途。先理解模型假设和训练过程；线性回归是基础例子，不能直接等同于语言模型。</p></div>
+        </article>
+        <article class="reading-item" id="android-rendering">
+          <div class="item-heading"><p class="item-meta"><span>技术长文 · 中文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://wiki.androidperformance.com/part1-fundamentals/ch02-rendering/01-rendering-architecture-evolution.html">Android 渲染架构与版本演进 <span aria-hidden="true">↗</span></a></h3><p class="item-author">Android Performance · Android 技术内幕</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把“提交了一帧”到“画面显示出来”的环节拆开，解释共享缓冲区为何还需要同步，以及应用、GPU、系统合成之间谁在等待谁。后续可用 Perfetto 对照实际证据。</p><p class="reading-start"><strong>从哪里读起</strong>先读“标准应用窗口的一帧经过哪些阶段”“BufferQueue：共享缓冲区的流转”“Fence：说明什么时候可以安全使用”。具体实现对照设备的 Android 版本。</p></div>
+        </article>
+        <article class="reading-item" id="software-complexity">
+          <div class="item-heading"><p class="item-meta"><span>图书章节 · 中文译文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://yingang.github.io/aposd2e-zh/ch02.html">软件设计的哲学：复杂性的本质 <span aria-hidden="true">↗</span></a></h3><p class="item-author">John Ousterhout · 第 2 章 / 社区译本</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把“代码复杂”具体拆成变更放大、认知负荷和未知的未知，再讨论依赖与模糊性怎样造成问题。可以用熟悉的模块检验这些解释，帮助判断接口与设计的实际成本。</p><p class="reading-start"><strong>从哪里读起</strong>本章可以完整读。留意一个小改动为何牵动许多地方，以及看起来简短的接口为何仍难以正确使用。</p></div>
+        </article>
+        <article class="reading-item" id="simd">
+          <div class="item-heading"><p class="item-meta"><span>技术文章 · 英文 / Zig 示例</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://mitchellh.com/writing/everyone-should-know-simd">Everyone Should Know SIMD <span aria-hidden="true">↗</span></a></h3><p class="item-author">Mitchell Hashimoto · 选读</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>用实际循环解释一次处理多个元素的过程，包括分块、并行运算、汇总和处理尾部剩余元素。可将已接触的数组切块与 CPU 性能优化联系起来。</p><p class="reading-start"><strong>从哪里读起</strong>先读 “Background: What Is SIMD?” 和 “The Common Shape”，再看真实例子。先理解处理方式；实际加速取决于数据规模、内存访问和编译器，需要测量。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reading-section humanities-section" id="humanities" aria-labelledby="humanities-title">
+      <div class="reading-section-heading"><div><p class="eyebrow muted">02 / PEOPLE, IDEAS &amp; HISTORY</p><h2 id="humanities-title">非技术阅读</h2></div><p>看具体的人，也看他们身处的时代。</p></div>
+      <div class="reading-list">
+        <article class="reading-item" id="hu-shih">
+          <div class="item-heading"><p class="item-meta"><span>历史人物 · 中文长文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://chaijing.substack.com/p/dcb">胡适：除了思想之外，什么是我？ <span aria-hidden="true">↗</span></a></h3><p class="item-author">柴静 · Chai’s Substack</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>文章结合录音、日记、书信与他人回忆，呈现人物在时代变化中的判断与处境。读到的段落区分了公开信“由别人代笔”和“是否违背本人意愿”，适合观察证据究竟能支持多大的结论。</p><p class="reading-start"><strong>从哪里读起</strong>从 1948 年胡适离开北平的叙述开始。留意材料记载、当事人的判断与作者解释之间的区别。</p></div>
+        </article>
+        <article class="reading-item" id="soulstealers">
+          <div class="item-heading"><p class="item-meta"><span>历史研究 · 图书</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://book.douban.com/subject/10471333/">叫魂：1768 年中国妖术大恐慌 <span aria-hidden="true">↗</span></a></h3><p class="item-author">孔飞力 · 链接为书目与目录</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>从一场具体的妖术恐慌切入，讨论百姓、地方官与皇帝的不同处境及相互作用。适合接着《万历十五年》的阅读线索，观察制度如何影响个人行动。</p><p class="reading-start"><strong>从哪里读起</strong>先读第一章“中国窃贼传奇”，看石匠、乞丐等人如何卷入事件，再进入后续制度分析。</p></div>
+        </article>
+        <article class="reading-item" id="gettier">
+          <div class="item-heading"><p class="item-meta"><span>知识论 · 英文 PDF</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://courses.physics.illinois.edu/phys419/sp2019/Gettier.pdf">有充分理由的真信念就是知识吗？ <span aria-hidden="true">↗</span></a></h3><p class="item-author">Edmund L. Gettier · 正文 3 页</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>用两个反例检验“知识”的一个经典定义：相信某事、有理由相信、结论为真，是否已经足够？篇幅很短，却能展示一个严密反例怎样动摇看似合理的解释。</p><p class="reading-start"><strong>从哪里读起</strong>先看 Case I 的求职与硬币例子，再回看开头的定义。PDF 包含封面，正文末页下方已进入另一篇论文。</p></div>
+        </article>
+        <article class="reading-item" id="persepolis">
+          <div class="item-heading"><p class="item-meta"><span>自传漫画 · 图书</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://book.douban.com/subject/4071859/">我在伊朗长大 <span aria-hidden="true">↗</span></a></h3><p class="item-author">玛赞·莎塔碧 · 链接为书目介绍</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>通过革命、战争与成长经历，把时代变化落到具体人物和日常生活里。适合关注历史，也喜欢自然情绪与叙事细节的阅读取向。</p><p class="reading-start"><strong>从哪里读起</strong>从开篇“面纱”读起，先跟随人物经历。保留自传的个人经验视角，观察宏观事件如何进入生活细节。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="reading-end"><span aria-hidden="true">✳</span><p>把读到的，慢慢变成自己的理解。</p><a href="#reading-title">回到书桌 ↑</a></div>
+  </main>
+  <footer class="site-footer"><a class="wordmark footer-wordmark" href="../" aria-label="jamlab 首页"><img class="brand-logo" src="../assets/jamlab-logo.png" alt="jamlab" width="460" height="460"></a><span>Keep a question. Follow the evidence.</span><a href="../">回到实验室 ↗</a></footer>
+</body>
+</html>
