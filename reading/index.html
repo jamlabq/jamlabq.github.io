@@ -28,8 +28,8 @@
         <p class="eyebrow"><span class="status-dot"></span> THE READING DESK / 004</p>
         <h1 id="reading-title">正在读<span>。</span></h1>
         <p class="reading-lead">沿着一个问题，<br>读懂机制，也读懂人的处境。</p>
-        <p class="reading-description">把值得读的材料放在一处，记下为什么推荐、从哪里读起。<br>实际阅读进度与感想，慢慢补上。</p>
-        <p class="reading-updated">最近更新 <time datetime="2026-12-07">2026-12-07</time><span>日期按北京时间记录</span></p>
+        <p class="reading-description">从过往阅读与浏览记录中，挑出值得继续读的材料。<br>技术沿着系统机制、工程方法与 AI 推理展开；人文围绕历史、制度与个人选择。每份材料都留下推荐理由和一个阅读起点。</p>
+        <p class="reading-updated">最近更新 <time datetime="2026-12-08">2026-12-08</time><span>日期按北京时间记录</span></p>
       </div>
       <aside class="start-note" aria-labelledby="start-title">
         <p class="note-label">挑一份，先翻开</p>
@@ -40,7 +40,7 @@
       </aside>
     </section>
 
-    <div class="reading-guide"><span class="reading-status">推荐待读</span><p>当前收录的是推荐材料。“推荐待读”表示尚未确认开始阅读，后续按实际反馈更新进度。</p></div>
+    <div class="reading-guide"><span class="reading-status">阅读说明</span><p>共 21 项：技术 13 项，人文 8 项。浏览、收藏不等于读过；“推荐待读”表示尚未确认开始。已知的阅读状态注明范围或确认日期，旧记录不代表今天的进度。每次选一份即可。</p></div>
 
     <section class="reading-section" id="technical" aria-labelledby="technical-title">
       <div class="reading-section-heading"><div><p class="eyebrow muted">01 / UNDER THE HOOD</p><h2 id="technical-title">技术阅读</h2></div><p>从一段计算，到系统为什么这样工作。</p></div>
@@ -65,6 +65,38 @@
           <div class="item-heading"><p class="item-meta"><span>技术文章 · 英文 / Zig 示例</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://mitchellh.com/writing/everyone-should-know-simd">Everyone Should Know SIMD <span aria-hidden="true">↗</span></a></h3><p class="item-author">Mitchell Hashimoto · 选读</p><span class="reading-status">推荐待读</span></div>
           <div class="item-body"><p><strong>推荐原因</strong>用实际循环解释一次处理多个元素的过程，包括分块、并行运算、汇总和处理尾部剩余元素。可将已接触的数组切块与 CPU 性能优化联系起来。</p><p class="reading-start"><strong>从哪里读起</strong>先读 “Background: What Is SIMD?” 和 “The Common Shape”，再看真实例子。先理解处理方式；实际加速取决于数据规模、内存访问和编译器，需要测量。</p></div>
         </article>
+        <article class="reading-item" id="binder-from-scratch">
+          <div class="item-heading"><p class="item-meta"><span>系统教程 · 中文 / C</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://shcalm.github.io/binderfromscratch/chapters/01-why-binder/">从零设计 Binder：为什么需要 Binder？ <span aria-hidden="true">↗</span></a></h3><p class="item-author">shcalm/binderfromscratch · 开发初稿</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>从跨进程执行一次加法出发，比较管道、Unix Socket、共享内存与专用驱动各自解决什么、还缺什么。先用 Socket 完成 RPC，再讨论对象、身份和生命周期怎样推动 Binder 的设计。</p><p class="reading-start"><strong>从哪里读起</strong>先读第 01 章的方案比较与请求/回复协议；有需要再回看 P01 进程。教学实现与 Android Binder 要分开理解，后续章节中的设计稿也不等于已经实现并验证。</p></div>
+        </article>
+        <article class="reading-item" id="csapp-memory">
+          <div class="item-heading"><p class="item-meta"><span>教材配套课程 · 英文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://www.cs.cmu.edu/~213/schedule.html">CS:APP：存储层次与缓存 <span aria-hidden="true">↗</span></a></h3><p class="item-author">Randal E. Bryant、David R. O’Hallaron · CMU 15-213 讲义入口</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把程序中的数组访问与缓存、主存的实际成本联系起来。理解局部性之后，才能解释为什么相同计算量、不同访问顺序的循环会有不同表现。</p><p class="reading-start"><strong>从哪里读起</strong>在课程表中找 “The Memory Hierarchy” 和 “Cache Memories”，对应教材第 6 章。先比较二维数组按行与按列访问；需要实践时再看 Cache Lab。</p></div>
+        </article>
+        <article class="reading-item" id="read-source-code">
+          <div class="item-heading"><p class="item-meta"><span>工程方法 · 中文译文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://github.com/freedombird9/how-to-read-source-code/blob/master/how-to-read-code.md">如何阅读源代码（How To Read Source Code） <span aria-hidden="true">↗</span></a></h3><p class="item-author">Aria Stewart · 社区译文 / GitHub</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把阅读目的、模块边界和代码的作用分开，说明连接代码、接口定义与实现代码该关注什么。适合将“看过很多文件”转成能解释一条具体调用路径。</p><p class="reading-start"><strong>从哪里读起</strong>先读“读代码不是一个线性过程”“读的顺序”及接口、连接代码的例子。挑一个具体请求，追踪参数怎样跨过接口，错误又怎样返回。</p></div>
+        </article>
+        <article class="reading-item" id="illustrated-transformer">
+          <div class="item-heading"><p class="item-meta"><span>模型图解 · 英文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://jalammar.github.io/illustrated-transformer/">The Illustrated Transformer <span aria-hidden="true">↗</span></a></h3><p class="item-author">Jay Alammar · 原文附中文译本入口</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>沿着向量在模型中的流动，解释词嵌入、自注意力与前馈网络的关系。图示能帮助区分模型结构、参与计算的数据，以及不同位置如何交换信息。</p><p class="reading-start"><strong>从哪里读起</strong>先读 “A High-Level Look” 到 “Self-Attention at a High Level”，再进入 Q、K、V 的计算。文章介绍原始编码器—解码器 Transformer，与 GPT、Qwen 的具体结构要分别对照。</p></div>
+        </article>
+        <article class="reading-item" id="llm-visualization">
+          <div class="item-heading"><p class="item-meta"><span>交互可视化 · 英文</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://bbycroft.net/llm">LLM Visualization <span aria-hidden="true">↗</span></a></h3><p class="item-author">Brendan Bycroft · 外部演示需要 JavaScript / WebGL</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>用可逐步查看的模型把 token 编号、嵌入、各层计算和输出概率连起来。绿色数值与蓝色权重的区分，让“数据怎样变化、参数在哪里参与”有了具体对象。</p><p class="reading-start"><strong>从哪里读起</strong>从 Introduction 的六字母排序例子开始，再看 Embedding 和 Output。先跟踪一个 token 的向量和形状；这个小模型用于展示计算过程，不能代表大型模型的全部行为。</p></div>
+        </article>
+        <article class="reading-item" id="systems-llm-inference">
+          <div class="item-heading"><p class="item-meta"><span>推理实现 · 英文 / Rust</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://blog.xiangpeng.systems/posts/how-to-llm-inference/">A system programmer’s guide to LLM inference <span aria-hidden="true">↗</span></a></h3><p class="item-author">Xiangpeng’s blog · 分段选读</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>从系统程序员的角度打开 GGUF 文件，把张量元信息、量化权重、矩阵计算和运行状态对应到实现。适合继续追问模型文件里的数字怎样成为一次实际计算。</p><p class="reading-start"><strong>从哪里读起</strong>先读 “What’s inside the file?”，看名称、shape、类型和 offset；再读 “The life of a tensor”。量化乘法与性能章节留作后续。文中具体 Qwen 变体的结构和测试结果有其适用范围。</p></div>
+        </article>
+        <article class="reading-item" id="parallel-programming">
+          <div class="item-heading"><p class="item-meta"><span>系统编程图书 · 英文 / PDF</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html">并行编程为什么难？（perfbook） <span aria-hidden="true">↗</span></a></h3><p class="item-author">Paul E. McKenney · 作者发布页 / 进阶选读</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>同时讨论性能、开发成本与通用性，再把并行的困难拆到任务划分、共享访问、资源分配和硬件通信。适合判断增加线程能否解决问题，以及为此付出的协调成本。</p><p class="reading-start"><strong>从哪里读起</strong>在 Introduction 中先读 “Parallel Programming Goals” 和 “Alternatives to Parallel Programming”，再读 “What Makes Parallel Programming Hard?”。先建立问题框架，锁、内存序和 RCU 章节按需查阅。</p></div>
+        </article>
+        <article class="reading-item" id="rust-book">
+          <div class="item-heading"><p class="item-meta"><span>编程教材 · 英文官方版</span><time datetime="2026-11-26">推荐于 2026-11-26</time><time datetime="2026-12-07">收录于 2026-12-07</time></p><h3><a href="https://doc.rust-lang.org/stable/book/ch04-00-understanding-ownership.html">Rust 程序设计语言：理解所有权 <span aria-hidden="true">↗</span></a></h3><p class="item-author">Steve Klabnik、Carol Nichols 与 Rust 社区 · 第 4 章选读</p><span class="reading-status">第 1 章已读完 · 其余阅读进度未确认</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>通过内存管理、值的转移与借用，解释 Rust 为什么对引用和生命周期作这些约束。把语法规则放回数据由谁持有、何时释放的问题中理解。</p><p class="reading-start"><strong>从哪里读起</strong>第 1 章已于 2026-11-27 反馈读完。后续可按需要查第 4 章的所有权、引用与 slice，对照一个数组传入函数的例子；这次选读不表示第 4 章已经开始或完成。</p></div>
+        </article>
       </div>
     </section>
 
@@ -86,6 +118,22 @@
         <article class="reading-item" id="persepolis">
           <div class="item-heading"><p class="item-meta"><span>自传漫画 · 图书</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://book.douban.com/subject/4071859/">我在伊朗长大 <span aria-hidden="true">↗</span></a></h3><p class="item-author">玛赞·莎塔碧 · 链接为书目介绍</p><span class="reading-status">推荐待读</span></div>
           <div class="item-body"><p><strong>推荐原因</strong>通过革命、战争与成长经历，把时代变化落到具体人物和日常生活里。适合关注历史，也喜欢自然情绪与叙事细节的阅读取向。</p><p class="reading-start"><strong>从哪里读起</strong>从开篇“面纱”读起，先跟随人物经历。保留自传的个人经验视角，观察宏观事件如何进入生活细节。</p></div>
+        </article>
+        <article class="reading-item" id="zizhi-tongjian">
+          <div class="item-heading"><p class="item-meta"><span>编年史 · 中文古籍</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://zh.wikisource.org/zh-hans/資治通鑑">资治通鉴 <span aria-hidden="true">↗</span></a></h3><p class="item-author">司马光等 · 链接为维基文库原文，所读版本未记录</p><span class="reading-status">正在读 · 2026-11-25 确认</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>编年体把不同人物的行动放回同一时间线，适合追踪决策之前有哪些条件、之后发生哪些变化。叙事之外的“臣光曰”也提供了辨别史事与史家判断的入口。</p><p class="reading-start"><strong>从哪里读起</strong>沿原有进度继续即可；若想选一段回看，可读卷一的三家分晋，分别看事件记载与司马光对名分的评论，并配合地图核对位置。当前具体卷次未知。</p></div>
+        </article>
+        <article class="reading-item" id="wanli-1587">
+          <div class="item-heading"><p class="item-meta"><span>历史研究 · 图书</span><time datetime="2026-12-07">推荐重读于 2026-12-07</time></p><h3><a href="https://yalebooks.yale.edu/book/9780300028843/1587-a-year-of-no-significance/">万历十五年 <span aria-hidden="true">↗</span></a></h3><p class="item-author">黄仁宇 · 链接为英文版出版社书目介绍</p><span class="reading-status">曾读 · 2009 年有阅读记录</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>通过皇帝、官员和思想人物的处境，把个人行动与制度运行放在一起考察。适合与《叫魂》对照，检视宏观解释怎样由具体事例支撑。</p><p class="reading-start"><strong>从哪里读起</strong>重读时先选万历皇帝与海瑞的相关章节，比较不同位置的人有哪些选择，以及限制从何而来。出版社页面提供内容简介；本次未核验全书正文，也未确认已经开始重读。</p></div>
+        </article>
+        <article class="reading-item" id="shang-yang">
+          <div class="item-heading"><p class="item-meta"><span>史传原文 · 中文古籍</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://baojie.github.io/shiji-kb/chapters/068_商君列传.html">史记：商君列传 <span aria-hidden="true">↗</span></a></h3><p class="item-author">司马迁 · 史记知识库整理页</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>旧记录中有引用本篇的评论，回到完整传记能检查一句话的前后情境。变法、执行、利益变化与人物结局也适合分开考察，避免只靠结局评价一项制度。</p><p class="reading-start"><strong>从哪里读起</strong>先读“三说孝公”“变法立信”对应原文，再看结尾“太史公曰”。区分司马迁记述、人物言论与现代整理页的标注，重要引文再与校点本核对。</p></div>
+        </article>
+        <article class="reading-item" id="jiangshan-map">
+          <div class="item-heading"><p class="item-meta"><span>历史地理 · 交互伴读</span><time datetime="2026-12-07">推荐于 2026-12-07</time></p><h3><a href="https://deanchen.me/jiangshan-map/">江山时序：中国历史地图时间轴 <span aria-hidden="true">↗</span></a></h3><p class="item-author">deanchen.me · 疆域、政区与古今地名</p><span class="reading-status">推荐待读</span></div>
+          <div class="item-body"><p><strong>推荐原因</strong>把历史书中的地名、政区和事件放到时间与空间中对照，补上只看人物与年代时容易忽略的地理条件。适合与《资治通鉴》《史记》一起查阅。</p><p class="reading-start"><strong>从哪里读起</strong>从正在读的一段事件挑一个地点，切换对应年代，再看古今地名与位置变化。站点注明疆域为示意性近似；精确边界与重要判断需另核史料。</p></div>
         </article>
       </div>
     </section>
