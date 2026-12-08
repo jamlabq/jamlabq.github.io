@@ -76,4 +76,6 @@ python3 tests/browser_check.py
 
 技术与非技术材料直接维护在 `reading/index.html`，每项记录推荐日期、标题、作者/来源、链接、推荐原因、阅读起点与实际状态。2026-12-07 回顾过往记录后，现有 21 项材料（技术 13 项、人文 8 项）。浏览记录中的候选经筛选后标为“推荐待读”；《资治通鉴》、Rust 第 1 章和《万历十五年》分别保留有依据的阅读状态、范围及确认时间。后续推荐在当次交互继续补入；重复材料更新原条目并保留首次推荐日期，进度只按用户反馈修改。更新时同步页首日期与条目统计，保持稳定锚点与两组分类。
 
-详细维护规则见 [reading/AGENTS.md](reading/AGENTS.md)。Pages 工作流仅复制阅读页的 HTML 与 CSS，不将维护说明发布为站点资源。本次实现和验证范围见 [页面实施说明](docs/superpowers/plans/2026-12-07-reading-page.md)。
+2026-12-08 增加 [资源索引](https://jamlabq.github.io/reading/resources.html)，静态内容位于 `reading/resources.html`。84 项资源分为课程与教材、模型与推理实现、Agent 与上下文、系统网络与性能、软件工程与数据系统、科技史与人文、工具与教学项目、资料导航八类，每项注明来源、类型、推荐原因、阅读起点、日期与状态。另有 7 项链接回书桌已有条目，保留原推荐日期与阅读状态。原始资料、私人会话和核验底稿不进入网站仓库。
+
+详细维护规则见 [reading/AGENTS.md](reading/AGENTS.md)。Pages 工作流仅复制阅读目录的 `index.html`、`resources.html` 与 `styles.css`，不将维护说明发布为站点资源。书桌初版实现和验证范围见 [页面实施说明](docs/superpowers/plans/2026-12-07-reading-page.md)。
